@@ -5,6 +5,12 @@ Backend & AI-integrated apps · Competitive programming in C++ / Java
 
 ---
 
+### 🎯 Check my current project
+
+**[Geoxplain](https://geoxplain.app/)** — Daily game where players describe a place without banned words and an AI model tries to guess it
+
+ 
+---
 ### 🚀 Featured projects
 
 **[GeoTrainerAI](https://github.com/Kerim-Altny/GeoTrainerAI)** — AI study tool for GeoGuessr players
